@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Productivity Hub",
+  "version": "1.0.0",
+  "description": "A lightweight home for everyday productivity tools.",
+  "permissions": ["storage", "activeTab", "scripting", "downloads", "sidePanel", "clipboardWrite"],
+  "host_permissions": ["https://api.mymemory.translated.net/*"],
+  "action": {
+    "default_title": "Productivity Hub"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "background": {
+    "service_worker": "scripts/service-worker.js"
+  }
+}
